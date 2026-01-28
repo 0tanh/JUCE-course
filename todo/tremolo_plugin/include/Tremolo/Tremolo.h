@@ -32,6 +32,7 @@ public:
   void reset() noexcept {}
 
 private:
+  juice::dsp::Oscillator<float> lfo;
   // You should put class members and private functions here
 };
 }  // namespace tremolo
